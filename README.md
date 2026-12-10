@@ -9,4 +9,4 @@ Both use CleanBrowsing Family Filter DNS, a 65-site hosts blocklist, and forced 
 
 Read the README in each folder before installing. Test on a VM / from a snapshot first. If you lose the lock password, recovery is deliberately hard — the original settings are unrecoverable without it.
 
-Licensed under the MIT License — see `LICENSE`.
+No licence file: you may look, but not copy, reuse or modify.
